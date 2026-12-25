@@ -1,0 +1,11 @@
+method,seed,episodes,arrival_rate,avg_recovery_steps,avg_collisions_after_event,manual_map_update_rate
+local_update_replan,42,4,1.0,28.5,0.0,0.0
+local_update_replan,43,4,1.0,28.5,0.0,0.0
+local_update_replan,44,4,1.0,28.5,0.0,0.0
+local_update_replan,45,4,1.0,28.5,0.0,0.0
+local_update_replan,46,4,1.0,28.5,0.0,0.0
+static_prior_map_follow,42,4,0.0,,0.0,1.0
+static_prior_map_follow,43,4,0.0,,0.0,1.0
+static_prior_map_follow,44,4,0.0,,0.0,1.0
+static_prior_map_follow,45,4,0.0,,0.0,1.0
+static_prior_map_follow,46,4,0.0,,0.0,1.0

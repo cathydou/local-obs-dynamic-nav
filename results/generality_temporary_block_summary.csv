@@ -1,0 +1,11 @@
+method,task,seed,episodes,success_rate,avg_recovery_steps,avg_collisions_after_event,avg_stale_memory_steps,avg_retained_correct_edges,avg_change_count
+global_clear_obs_plan,temporary_block,42,100,0.89,69.50561797752809,0.0,248.08,190.4340107871147,3.99
+global_clear_obs_plan,temporary_block,43,100,0.9,70.28888888888889,0.0,223.15,198.16197958958386,4.0
+global_clear_obs_plan,temporary_block,44,100,0.92,63.84782608695652,0.0,289.6,207.2280282292741,4.01
+global_clear_obs_plan,temporary_block,45,100,0.91,67.71428571428571,0.0,253.58,196.09135659264473,3.99
+global_clear_obs_plan,temporary_block,46,100,0.92,74.67391304347827,0.0,258.85,205.81138839238847,4.0
+local_update_plan,temporary_block,42,100,1.0,69.7,0.0,431.46,262.58156425111866,3.99
+local_update_plan,temporary_block,43,100,1.0,68.3,0.0,396.76,263.094404813268,4.0
+local_update_plan,temporary_block,44,100,1.0,68.98,0.0,457.31,265.4596997930018,4.01
+local_update_plan,temporary_block,45,100,1.0,68.48,0.0,461.09,265.4035564734935,3.99
+local_update_plan,temporary_block,46,100,1.0,72.3,0.0,446.19,275.2516793567107,4.0

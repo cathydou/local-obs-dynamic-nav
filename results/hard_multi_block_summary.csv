@@ -1,0 +1,11 @@
+method,task,seed,episodes,success_rate,avg_recovery_steps,avg_collisions_after_event,avg_stale_memory_steps,avg_retained_correct_edges,avg_change_count,arrived_rate,no_path_rate,timeout_rate
+global_clear_obs_plan,multi_block,42,100,1.0,71.58,0.0,25.29,139.127078743938,6.99,1.0,0.0,0.0
+global_clear_obs_plan,multi_block,43,100,1.0,74.64,0.0,32.46,140.09201965049826,7.0,1.0,0.0,0.0
+global_clear_obs_plan,multi_block,44,100,1.0,68.16,0.0,24.61,124.267187191952,7.01,1.0,0.0,0.0
+global_clear_obs_plan,multi_block,45,100,1.0,72.38,0.0,26.49,129.93907931958034,6.99,1.0,0.0,0.0
+global_clear_obs_plan,multi_block,46,100,1.0,73.78,0.0,25.89,136.38826131738725,7.0,1.0,0.0,0.0
+local_update_plan,multi_block,42,100,1.0,67.52,0.0,64.0,288.67068191346584,6.99,1.0,0.0,0.0
+local_update_plan,multi_block,43,100,1.0,70.0,0.0,56.25,296.04052228293153,7.0,1.0,0.0,0.0
+local_update_plan,multi_block,44,100,1.0,64.56,0.0,34.2,275.1160144409432,7.01,1.0,0.0,0.0
+local_update_plan,multi_block,45,100,1.0,68.22,0.0,57.95,287.2018322919641,6.99,1.0,0.0,0.0
+local_update_plan,multi_block,46,100,1.0,69.22,0.0,56.19,292.3528387024509,7.0,1.0,0.0,0.0
