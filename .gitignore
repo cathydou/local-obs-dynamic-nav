@@ -2,3 +2,5 @@ maze_env/
 __pycache__/
 *.pyc
 .DS_Store
+*.mov
+*.mp4

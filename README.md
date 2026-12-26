@@ -1,5 +1,7 @@
 # Local-Observation Dynamic Occupancy Navigation (Python, Gymnasium)
 
+![Level 3 demo: add obstacles while it walks](demo.gif)
+
 An interactive grid-world prototype and benchmark for **partial-observability dynamic navigation**. The agent sees only its current cell and four adjacent neighbors. It does not receive the ground-truth maze. It keeps a directed-edge occupancy memory and replans when a visible cell disagrees with that memory.
 
 ## Quick Start
